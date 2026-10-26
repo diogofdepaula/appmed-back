@@ -293,7 +293,7 @@ Relatorios.init({
 		type: DataTypes.STRING
 	},
 	// OSTEOPOROSE
-		/////
+	/////
 	fxmaiores: {
 		type: DataTypes.STRING
 	},
@@ -307,6 +307,12 @@ Relatorios.init({
 		type: DataTypes.STRING
 	},
 	ft: {
+		type: DataTypes.STRING
+	},
+	rd: {
+		type: DataTypes.STRING
+	},
+	justifmenopausa: {
 		type: DataTypes.STRING
 	},
 	riscofx: {
@@ -326,6 +332,9 @@ Relatorios.init({
 	},
 	ttoanterior: {
 		type: DataTypes.TEXT
+	},
+	menopausa: {
+		type: DataTypes.BOOLEAN
 	},
 }, {
 	sequelize,
